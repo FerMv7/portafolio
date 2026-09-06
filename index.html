@@ -192,15 +192,25 @@
        con components.js y app.js. Para agregar un tema nuevo NO se toca
        este archivo: solo creas el .js del tema y agregas una línea en
        manifest.js. Ver README.md para el detalle completo. -->
-  <script src="js/data/contenido.js"></script>
+<script src="js/data/contenido.js"></script>
   <script src="js/data/conocimientos/_cargador.js"></script>
   <script src="js/data/conocimientos/manifest.js"></script>
+  
+  <!-- Carga dinámica segura de los temas -->
   <script>
-    ARCHIVOS_CONOCIMIENTOS.forEach(function (ruta) {
-      document.write('<script src="' + ruta + '"><' + '/script>');
-    });
+    if (window.ARCHIVOS_CONOCIMIENTOS && Array.isArray(window.ARCHIVOS_CONOCIMIENTOS)) {
+      window.ARCHIVOS_CONOCIMIENTOS.forEach(function (ruta) {
+        // Limpiamos la diagonal '/' al inicio si la hubiera para evitar fallos en GitHub Pages
+        var rutaLimpia = ruta.startsWith('/') ? ruta.substring(1) : ruta;
+        var script = document.createElement('script');
+        script.src = rutaLimpia;
+        script.async = false; // Mantiene el orden exacto de ejecucion
+        document.head.appendChild(script);
+      });
+    }
   </script>
-  <script src="js/components.js"></script>
-  <script src="js/app.js"></script>
+
+  <script src="js/components.js" defer></script>
+  <script src="js/app.js" defer></script>
 </body>
 </html>
