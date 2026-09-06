@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="claro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio — Data Architecture &amp; Data Science</title>
+  <meta name="description" content="Portafolio profesional: arquitectura de datos, ciencia de datos, cursos, certificaciones, proyectos y hobbies." />
+
+  <!-- Tipografías: Manrope (títulos), Inter (texto), JetBrains Mono (código / etiquetas técnicas) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Barra de progreso de lectura -->
+  <div class="progreso-scroll" id="progreso-scroll" aria-hidden="true"></div>
+
+  <!-- ============ NAVEGACIÓN ============ -->
+  <header class="nav">
+    <div class="nav__contenedor contenedor">
+      <a href="#inicio" class="nav__marca">
+        <span class="nav__marca-punto"></span> FMV
+      </a>
+
+      <nav class="nav__menu" id="nav-menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#conocimientos">Conocimientos</a>
+        <a href="#cursos">Curos y Certificaciones</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="nav__acciones">
+        <button id="boton-tema" class="boton-icono" aria-label="Cambiar tema"></button>
+        <button id="nav-toggle" class="boton-icono nav__toggle" aria-label="Abrir menú" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="inicio" class="hero">
+      <div class="contenedor hero__grid" id="hero-content">
+        <!-- generado por app.js -->
+      </div>
+    </section>
+
+    <!-- ============ SOBRE MÍ ============ -->
+    <section id="sobre-mi" class="seccion">
+      <div class="contenedor">
+        <p class="eyebrow reveal">Quién soy</p>
+        <h2 class="seccion__titulo reveal">Sobre mí</h2>
+        <div class="sobremi__grid" id="sobremi-content">
+          <!-- generado por app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ÁREAS DE CONOCIMIENTO ============ -->
+    <section id="conocimientos" class="seccion seccion--alterna">
+      <div class="contenedor">
+        <p class="eyebrow reveal">Bloque · Materia · Tema</p>
+        <h2 class="seccion__titulo reveal">Áreas de conocimiento</h2>
+        <p class="seccion__intro reveal">
+          Explora el mapa de temas que domino, organizado como un esquema de datos: cada bloque agrupa materias,
+          y cada materia agrupa temas puntuales. Toca cualquier tema para ver su contenido: descripciones, código,
+          gráficos, tablas y enlaces.
+        </p>
+        <div class="bloques-grid" id="conocimientos-content">
+          <!-- generado por app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CURSOS Y CERTIFICACIONES ============ -->
+    <section id="cursos" class="seccion">
+      <div class="contenedor">
+        <p class="eyebrow reveal">Formación continua</p>
+        <h2 class="seccion__titulo reveal">Cursos y Certificaciones</h2>
+        <p class="seccion__intro reveal">
+          Certificaciones profesionales y cursos especializados que he tomado. Toca cualquiera
+          para ver el detalle: institución, fecha, credencial y material relacionado.
+        </p>
+        <div class="bloques-grid" id="cursos-content">
+          <!-- generado por app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOBBIES ============ -->
+    <section id="hobbies" class="seccion seccion--alterna">
+      <div class="contenedor">
+        <p class="eyebrow reveal">Fuera del trabajo</p>
+        <h2 class="seccion__titulo reveal">Hobbies</h2>
+        <p class="seccion__intro reveal">
+          Ciclismo y fotografía, mis dos escapes favoritos. Toca cualquier tema para ver
+          fotos y más detalles.
+        </p>
+        <div class="bloques-grid" id="hobbies-content">
+          <!-- generado por app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROYECTOS ============ -->
+    <section id="proyectos" class="seccion">
+      <div class="contenedor">
+        <p class="eyebrow reveal">Portafolio</p>
+        <h2 class="seccion__titulo reveal">Proyectos</h2>
+        <div class="proyectos-grid" id="proyectos-content">
+          <!-- generado por app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HABILIDADES ============ -->
+    <section id="habilidades" class="seccion seccion--alterna">
+      <div class="contenedor">
+        <p class="eyebrow reveal">Caja de herramientas</p>
+        <h2 class="seccion__titulo reveal">Habilidades</h2>
+        <div class="habilidades-grid" id="habilidades-content">
+          <!-- generado por app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section id="contacto" class="seccion">
+      <div class="contenedor">
+        <p class="eyebrow reveal">Hablemos</p>
+        <h2 class="seccion__titulo reveal">Contacto</h2>
+        <div id="contacto-content">
+          <!-- generado por app.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor footer__grid">
+      <p>© <span id="anio-actual"></span> — Hecho con HTML, CSS y JavaScript.</p>
+      <a href="#inicio" class="footer__volver">Volver al inicio</a>
+    </div>
+  </footer>
+
+  <!-- Botón flotante volver arriba -->
+  <button id="boton-arriba" class="boton-arriba" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- ============ MODAL — visor de imágenes (lightbox) ============ -->
+  <div class="modal" id="modal" data-modal-cerrar>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+      <header class="modal__header">
+        <h3 id="modal-titulo"></h3>
+        <button class="modal__cerrar" data-modal-cerrar aria-label="Cerrar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </header>
+      <div class="modal__cuerpo" id="modal-cuerpo"></div>
+    </div>
+  </div>
+
+  <!-- ============ VISTA DE DETALLE — página completa para un tema ============ -->
+  <div class="vista-detalle" id="vista-detalle" aria-hidden="true">
+    <header class="vista-detalle__header">
+      <div class="contenedor vista-detalle__header-inner">
+        <button class="vista-detalle__volver" id="vista-detalle-volver">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+          <span id="vista-detalle-volver-texto">Volver</span>
+        </button>
+        <p class="vista-detalle__migas" id="vista-detalle-migas"></p>
+      </div>
+    </header>
+    <div class="contenedor vista-detalle__cuerpo" id="vista-detalle-cuerpo">
+      <!-- generado por app.js -->
+    </div>
+  </div>
+
+  <!-- Datos primero (contenido.js declara CONOCIMIENTOS vacío). Luego el
+       cargador (_cargador.js) define registrarTema(), y el manifiesto
+       (manifest.js) lista todos los archivos de tema que existen dentro
+       de js/data/conocimientos/<bloque>/<materia>/<tema>.js — el script
+       inline de abajo los inyecta uno por uno, en orden, antes de seguir
+       con components.js y app.js. Para agregar un tema nuevo NO se toca
+       este archivo: solo creas el .js del tema y agregas una línea en
+       manifest.js. Ver README.md para el detalle completo. -->
+  <script src="js/data/contenido.js"></script>
+  <script src="js/data/conocimientos/_cargador.js"></script>
+  <script src="js/data/conocimientos/manifest.js"></script>
+  <script>
+    ARCHIVOS_CONOCIMIENTOS.forEach(function (ruta) {
+      document.write('<script src="' + ruta + '"><' + '/script>');
+    });
+  </script>
+  <script src="js/components.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
