@@ -192,43 +192,15 @@
        con components.js y app.js. Para agregar un tema nuevo NO se toca
        este archivo: solo creas el .js del tema y agregas una línea en
        manifest.js. Ver README.md para el detalle completo. -->
-<!-- Carga de datos base -->
   <script src="js/data/contenido.js"></script>
   <script src="js/data/conocimientos/_cargador.js"></script>
   <script src="js/data/conocimientos/manifest.js"></script>
-  <script src="js/components.js"></script>
-
-  <!-- Carga asíncrona pero en orden garantizado para Local y GitHub Pages -->
   <script>
-    (function() {
-      // Función para cargar un script devolviendo una Promesa
-      function cargarScript(src) {
-        return new Promise(function(resolve, reject) {
-          var rutaLimpia = src.startsWith('/') ? src.substring(1) : src;
-          var script = document.createElement('script');
-          script.src = rutaLimpia;
-          script.onload = resolve;
-          script.onerror = function() {
-            console.error('No se pudo cargar el archivo:', rutaLimpia);
-            resolve(); // Continuar con los demás aunque uno falle
-          };
-          document.head.appendChild(script);
-        });
-      }
-
-      // Esperar a que exista el arreglo manifiesto
-      if (window.ARCHIVOS_CONOCIMIENTOS && Array.isArray(window.ARCHIVOS_CONOCIMIENTOS)) {
-        // Cargar todos los temas en paralelo
-        Promise.all(window.ARCHIVOS_CONOCIMIENTOS.map(cargarScript))
-          .then(function() {
-            // Una vez descargados y registrados TODOS los temas, cargamos app.js
-            return cargarScript('js/app.js');
-          });
-      } else {
-        // Si no hay temas en el manifiesto, cargar app.js directamente
-        cargarScript('js/app.js');
-      }
-    })();
+    ARCHIVOS_CONOCIMIENTOS.forEach(function (ruta) {
+      document.write('<script src="' + ruta + '"><' + '/script>');
+    });
   </script>
+  <script src="js/components.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
