@@ -11,7 +11,7 @@ automáticamente a partir de ellos, así que ampliar el sitio nunca implica toca
 /css/styles.css                                → todos los estilos
 /js/data/contenido.js                          → ⭐ PERFIL, CURSOS, HOBBIES y PROYECTOS
 /js/data/conocimientos/
-    _cargador.js                               → motor: define registrarTema() (no lo tocas)
+    \_cargador.js                               → motor: define registrarTema() (no lo tocas)
     manifest.js                                → ⭐ lista de archivos de tema que existen (agregas 1 línea por tema nuevo)
     <bloque-id>/
         <materia-id>/
@@ -21,7 +21,7 @@ automáticamente a partir de ellos, así que ampliar el sitio nunca implica toca
 /assets/img/                                   → tus imágenes, diagramas, gráficos, capturas
 ```
 
-Los archivos marcados con ⭐ son los que vas a editar normalmente. `_cargador.js`,
+Los archivos marcados con ⭐ son los que vas a editar normalmente. `\_cargador.js`,
 `components.js` y `app.js` casi nunca los tocas: son "motor", no contenido.
 
 ## Cómo ver la página localmente
@@ -32,7 +32,7 @@ python3 -m http.server 8000
 # abre http://localhost:8000
 ```
 
----
+\---
 
 ## "Áreas de conocimiento" — por carpetas, un archivo por tema
 
@@ -56,7 +56,7 @@ js/data/conocimientos/
       flujo-descontado.js
 ```
 
-### 1. Crear un tema nuevo
+### 1\. Crear un tema nuevo
 
 Crea el archivo en la ruta `js/data/conocimientos/<bloque-id>/<materia-id>/<tema-id>.js`
 (crea las carpetas si no existen) con este contenido:
@@ -75,23 +75,23 @@ registrarTema(
 );
 ```
 
-- Si el **bloque** (`ciencia-de-datos`) o la **materia** (`simulacion-estocastica`) ya
-  existen porque otro tema los registró antes, `registrarTema` los reutiliza — no se
-  duplican. Si no existen, los crea automáticamente. Por eso repites el nombre/icono del
-  bloque y el nombre de la materia en cada archivo: es información redundante a propósito,
-  para que cada archivo de tema sea autónomo y puedas moverlo, copiarlo o borrarlo sin
-  tener que editar un archivo "padre" en otro lado.
-- El `icono` del bloque solo hace falta indicarlo una vez (en cualquiera de sus temas);
-  si lo repites en varios no pasa nada, simplemente se ignora después de la primera vez.
+* Si el **bloque** (`ciencia-de-datos`) o la **materia** (`simulacion-estocastica`) ya
+existen porque otro tema los registró antes, `registrarTema` los reutiliza — no se
+duplican. Si no existen, los crea automáticamente. Por eso repites el nombre/icono del
+bloque y el nombre de la materia en cada archivo: es información redundante a propósito,
+para que cada archivo de tema sea autónomo y puedas moverlo, copiarlo o borrarlo sin
+tener que editar un archivo "padre" en otro lado.
+* El `icono` del bloque solo hace falta indicarlo una vez (en cualquiera de sus temas);
+si lo repites en varios no pasa nada, simplemente se ignora después de la primera vez.
 
-### 2. Registrar el archivo en `manifest.js`
+### 2\. Registrar el archivo en `manifest.js`
 
 Como es un sitio 100% estático, el navegador no puede "ver" qué archivos hay dentro de una
 carpeta por sí solo — hay que decírselo. Por eso, después de crear el archivo del tema,
 agrega **una línea** en `js/data/conocimientos/manifest.js`:
 
 ```javascript
-window.ARCHIVOS_CONOCIMIENTOS = [
+window.ARCHIVOS\_CONOCIMIENTOS = \[
   // ...las que ya había...
   "js/data/conocimientos/ciencia-de-datos/simulacion-estocastica/cadenas-de-markov.js", // 👈 nueva
 ];
@@ -104,7 +104,7 @@ sitio qué archivos existen para poder cargarlos.
 Con esos dos pasos (crear el archivo del tema + agregar su línea en `manifest.js`) el
 tema ya aparece en el sitio. No tocas `index.html` ni ningún otro archivo.
 
-### 3. Controlar el orden de los temas — campo `orden`
+### 3\. Controlar el orden de los temas — campo `orden`
 
 Cada tema puede traer un campo `orden` (número). Dentro de cada materia, los temas se
 muestran ordenados de menor a mayor según ese número. Si lo omites, el tema se coloca al
@@ -112,7 +112,7 @@ final. Recomendación: numera de 10 en 10 (`10, 20, 30...`) en vez de consecutiv
 (`1, 2, 3...`) — así, si más adelante quieres insertar un tema entre el primero y el
 segundo, le pones `orden: 15` sin tener que renumerar todos los demás.
 
-### 4. Crear un Bloque o una Materia nueva
+### 4\. Crear un Bloque o una Materia nueva
 
 No hace falta ningún paso especial: solo crea el primer archivo de tema con el
 `id`/`nombre` del bloque y de la materia que quieras (aunque no existan todavía) y
@@ -136,7 +136,7 @@ registrarTema(
 Y agrega su línea en `manifest.js`, igual que cualquier otro tema. Iconos disponibles:
 `database`, `chart`, `code`, `file`, `notebook`, `link`, `bike`, `camera`.
 
-### 5. Campos disponibles dentro de un tema
+### 5\. Campos disponibles dentro de un tema
 
 Todos son **opcionales** — agrega solo los que necesites:
 
@@ -146,14 +146,14 @@ Todos son **opcionales** — agrega solo los que necesites:
   titulo: "Clustering jerárquico",
   orden: 40,
   descripcion: "Resumen corto de una o dos líneas (opcional, va primero).",
-  imagenes: ["assets/img/mi-imagen.png"],
-  graficos: ["assets/img/mi-grafico.png"],
-  codigo: [{ lenguaje: "python", contenido: "print('hola mundo')" }],
-  tablas: [{ encabezados: ["A", "B"], filas: [["1", "2"], ["3", "4"]] }],
-  enlaces: [{ texto: "Artículo relacionado", url: "https://..." }],
-  pdfs: [{ titulo: "Paper original", url: "assets/img/paper.pdf" }],
-  notebooks: [{ titulo: "Notebook de práctica", url: "https://colab.research.google.com/..." }],
-  archivos: [{ nombre: "dataset.csv", url: "assets/img/dataset.csv" }],
+  imagenes: \["assets/img/mi-imagen.png"],
+  graficos: \["assets/img/mi-grafico.png"],
+  codigo: \[{ lenguaje: "python", contenido: "print('hola mundo')" }],
+  tablas: \[{ encabezados: \["A", "B"], filas: \[\["1", "2"], \["3", "4"]] }],
+  enlaces: \[{ texto: "Artículo relacionado", url: "https://..." }],
+  pdfs: \[{ titulo: "Paper original", url: "assets/img/paper.pdf" }],
+  notebooks: \[{ titulo: "Notebook de práctica", url: "https://colab.research.google.com/..." }],
+  archivos: \[{ nombre: "dataset.csv", url: "assets/img/dataset.csv" }],
   contenidoExtendido: "<h3>Sección larga</h3><p>HTML libre para explicar a fondo.</p>",
 }
 ```
@@ -184,16 +184,16 @@ registrarTema(
     titulo: "Clustering jerárquico",
     orden: 40,
     descripcion: "Resumen corto de una o dos líneas (aparece antes de todo).",
-    secciones: [
+    secciones: \[
       { subtitulo: "¿Qué es?", descripcion: "Explicación del concepto..." },
       {
         subtitulo: "Cómo funciona el algoritmo",
         descripcion: "Paso a paso...",
-        graficos: ["assets/img/dendrograma.png"],
+        graficos: \["assets/img/dendrograma.png"],
       },
       {
         subtitulo: "Ejemplo en código",
-        codigo: [{ lenguaje: "python", contenido: "from scipy.cluster.hierarchy import linkage" }],
+        codigo: \[{ lenguaje: "python", contenido: "from scipy.cluster.hierarchy import linkage" }],
       },
       // ...agrega tantas como necesites
     ],
@@ -206,7 +206,7 @@ superior del tema — puedes usar solo el modo simple, solo `secciones`, o combi
 la descripción corta como introducción y `secciones` para el desarrollo. El campo
 `contenidoExtendido` (HTML libre) también está disponible dentro de cada sección.
 
----
+\---
 
 ## `PERFIL`, `CURSOS`, `HOBBIES` y `PROYECTOS`
 
@@ -227,7 +227,7 @@ PROYECTOS.push({
   nombre: "Nombre del proyecto",
   descripcion: "Breve descripción de una o dos líneas.",
   imagen: "assets/img/proyecto-3.png",
-  tecnologias: ["Python", "Docker"],
+  tecnologias: \["Python", "Docker"],
   github: "https://github.com/tu-usuario/proyecto-3",
   demo: "https://tu-demo.com",     // deja "" si no tienes demo
   fecha: "2026",
@@ -237,16 +237,16 @@ PROYECTOS.push({
 ### Agregar imágenes, PDFs o gráficos
 
 1. Copia el archivo dentro de `assets/img/` (puedes crear subcarpetas, p. ej.
-   `assets/img/ml/clustering-1.png`).
+`assets/img/ml/clustering-1.png`).
 2. Usa esa ruta relativa en el campo correspondiente (`imagenes`, `graficos`, `pdfs`,
-   `archivos`). No hay límite de imágenes por tema.
+`archivos`). No hay límite de imágenes por tema.
 
 ### Actualizar tus datos de perfil, redes y CV
 
 Edita el objeto `PERFIL` en `contenido.js`: nombre, profesión, foto, historia, intereses,
 tecnologías favoritas, correo, redes sociales y la ruta a tu CV en PDF.
 
----
+\---
 
 ## Componentes reutilizables
 
@@ -261,12 +261,12 @@ El botón de sol/luna cambia el tema y recuerda la preferencia (guardada en
 
 ## Accesibilidad
 
-- Etiquetas semánticas (`header`, `main`, `section`, `footer`, `nav`).
-- Foco visible en todos los elementos interactivos.
-- El modal atrapa el foco y se puede cerrar con `Esc`.
-- Las animaciones respetan `prefers-reduced-motion`.
+* Etiquetas semánticas (`header`, `main`, `section`, `footer`, `nav`).
+* Foco visible en todos los elementos interactivos.
+* El modal atrapa el foco y se puede cerrar con `Esc`.
+* Las animaciones respetan `prefers-reduced-motion`.
 
----
+\---
 
 ## Cómo desplegar en GitHub Pages
 
@@ -277,13 +277,13 @@ cambia nada de esto: GitHub Pages sirve archivos estáticos tal cual estén orga
 1. Crea un repositorio en GitHub (por ejemplo `mi-portafolio`).
 2. Sube el contenido de esta carpeta a la raíz del repositorio:
 
-   ```bash
+```bash
    cd portfolio
    git init
    git add .
    git commit -m "Primera versión del portafolio"
    git branch -M main
-   git remote add origin https://github.com/TU_USUARIO/mi-portafolio.git
+   git remote add origin https://github.com/TU\_USUARIO/mi-portafolio.git
    git push -u origin main
    ```
 
@@ -292,22 +292,22 @@ cambia nada de esto: GitHub Pages sirve archivos estáticos tal cual estén orga
 5. Elige la rama `main` y la carpeta `/ (root)`.
 6. Guarda. En un par de minutos tu portafolio estará disponible en:
 
-   ```
-   https://TU_USUARIO.github.io/mi-portafolio/
+```
+   https://TU\_USUARIO.github.io/mi-portafolio/
    ```
 
 7. Cada `git push` con cambios (incluyendo archivos nuevos dentro de
-   `js/data/conocimientos/`, mientras los agregues también a `manifest.js`) actualiza el
-   sitio automáticamente.
+`js/data/conocimientos/`, mientras los agregues también a `manifest.js`) actualiza el
+sitio automáticamente.
 
----
+\---
 
 ## Próximos pasos sugeridos
 
-- Reemplaza `PERFIL.fotoUrl` con tu foto real.
-- Sustituye las imágenes SVG de ejemplo por tus propias capturas, diagramas, badges y
-  fotos de tus hobbies.
-- Ve agregando temas dentro de `js/data/conocimientos/` conforme avances — no hay
-  límite de bloques, materias o temas.
-- La sección "Habilidades" (`HABILIDADES` / `#habilidades`) queda en el HTML pero
-  todavía no se renderiza desde `app.js` — dime si quieres que la active.
+* Sustituye las imágenes SVG de ejemplo por tus propias capturas, diagramas, badges y
+fotos de tus hobbies.
+* Ve agregando temas dentro de `js/data/conocimientos/` conforme avances — no hay
+límite de bloques, materias o temas.
+* La sección "Habilidades" (`HABILIDADES` / `#habilidades`) queda en el HTML pero
+todavía no se renderiza desde `app.js` — dime si quieres que la active.
+

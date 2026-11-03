@@ -88,7 +88,7 @@ const CONOCIMIENTOS = [];
 const CURSOS = [
   {
     id: "certificaciones-profesionales",
-    nombre: "Certificaciones profesionales",
+    nombre: "Diplomados y Cursos",
     icono: "file",
     materias: [
       {
@@ -97,18 +97,18 @@ const CURSOS = [
         temas: [
           {
             id: "aws-data-analytics",
-            titulo: "AWS Certified Data Analytics",
+            titulo: "Educacion financiera CONDUSEF",
             descripcion:
               "Certificación enfocada en diseñar e implementar servicios de analítica de datos en AWS, cubriendo ingesta, almacenamiento, procesamiento, análisis y visualización.",
             tablas: [
               {
-                encabezados: ["Institución", "Fecha", "Vigencia"],
-                filas: [["Amazon Web Services", "2025", "3 años"]],
+                encabezados: ["Institución", "Fecha", ""],
+                filas: [["CONDUSEF", "2026", ""]],
               },
             ],
-            imagenes: ["assets/img/placeholder-badge.svg"],
+            imagenes: ["assets/img/Conduseft.png"],
             enlaces: [{ texto: "Verificar credencial", url: "#" }],
-            pdfs: [{ titulo: "Certificado (PDF)", url: "assets/img/CV.pdf" }],
+            pdfs: [{ titulo: "Certificado (PDF)", url: "assets/img/diplomado_condusef.pdf" }],
           },
           {
             id: "google-data-engineer",
