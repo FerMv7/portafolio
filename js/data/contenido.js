@@ -93,13 +93,13 @@ const CURSOS = [
     materias: [
       {
         id: "credenciales",
-        nombre: "Credenciales vigentes",
+        nombre: "Cursos y diplomados",
         temas: [
           {
             id: "aws-data-analytics",
             titulo: "Educacion financiera CONDUSEF",
             descripcion:
-              "Certificación enfocada en diseñar e implementar servicios de analítica de datos en AWS, cubriendo ingesta, almacenamiento, procesamiento, análisis y visualización.",
+              "Diplomado para adquirir competencias para manejar mejor el dinero, aprovechar servicios financieros y tomar decisiones informadas",
             tablas: [
               {
                 encabezados: ["Institución", "Fecha", ""],

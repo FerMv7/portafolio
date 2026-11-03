@@ -1,0 +1,43 @@
+:root {
+  /* Paleta amigable: Azul fresco y acentos cálidos/suaves */
+  --color-primary: #3B82F6;        /* Azul vibrante y amigable */
+  --color-primary-dark: #1D4ED8;   /* Para hovers y texto con énfasis */
+  --color-primary-light: #93C5FD;  /* Para contrastes suaves */
+  --color-dark: #1E293B;           /* Slate oscuro (menos duro que el negro) */
+  --color-gray: #94A3B8;           /* Gris neutro equilibrado */
+  --color-white: #F8FAFC;          /* Blanco cálido/suave */
+  --color-complement: #64748B;     /* Texto secundario de excelente lectura */
+
+  /* Tema claro (por defecto) */
+  --bg: #F8FAFC;
+  --bg-alterna: #F1F5F9;
+  --bg-tarjeta: #FFFFFF;
+  --texto: #1E293B;
+  --texto-suave: #64748B;
+  --borde: #E2E8F0;
+  --sombra: 0 4px 20px -2px rgba(148, 163, 184, 0.15);
+  --sombra-hover: 0 12px 28px -4px rgba(59, 130, 246, 0.18);
+
+  /* Tipografía */
+  --fuente-display: 'Manrope', system-ui, sans-serif;
+  --fuente-texto: 'Inter', system-ui, sans-serif;
+  --fuente-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Layout */
+  --ancho-max: 1180px;
+  --radio: 16px;
+  --radio-sm: 10px;
+  --transicion: 220ms cubic-bezier(.4, 0, .2, 1);
+}
+
+html[data-tema="oscuro"] {
+  --bg: #0F172A;
+  --bg-alterna: #1E293B;
+  --bg-tarjeta: #1E293B;
+  --texto: #F8FAFC;
+  --texto-suave: #94A3B8;
+  --borde: #334155;
+  --sombra: 0 4px 20px rgba(0, 0, 0, 0.3);
+  --sombra-hover: 0 12px 28px rgba(0, 0, 0, 0.45);
+  --color-primary: #60A5FA;
+}
