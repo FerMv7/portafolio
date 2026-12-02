@@ -35,6 +35,6 @@ window.ARCHIVOS_CONOCIMIENTOS = [
   "js/data/conocimientos/ciencia-de-datos/simulacion-estocastica/monte-carlo.js",
   "js/data/conocimientos/ciencia-de-datos/simulacion-estocastica/monte-carlo.js",
   "js/data/conocimientos/finanzas/valuacion/flujo-descontado.js",
-  "js/data/conocimientos/finanzas/inversiones/cetes.js",
+  "js/data/conocimientos/finanzas/inversiones/cete.js",
   "js/data/conocimientos/finanzas/inversiones/bursatil.js"
 ]
