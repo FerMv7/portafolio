@@ -5,12 +5,12 @@ registrarTema(
   "icono": "chart"
 },
 {
-  "id": "valuacion",
-  "nombre": "CETES"
+  "id": "inversiones",
+  "nombre": "Inversiones"
 },
 {
-  "id": "flujo-descontado",
-  "titulo": "Flujo de caja descontado",
+  "id": "cetes",
+  "titulo": "Cetes",
   "orden": 10,
   "descripcion": "Método para estimar el valor de una inversión a partir de sus flujos de efectivo futuros, traídos a valor presente.",
   "secciones": [
