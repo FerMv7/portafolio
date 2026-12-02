@@ -33,5 +33,6 @@ window.ARCHIVOS_CONOCIMIENTOS = [
   "js/data/conocimientos/ciencia-de-datos/machine-learning/clustering.js",
   "js/data/conocimientos/ciencia-de-datos/simulacion-estocastica/movimiento-browniano.js",
   "js/data/conocimientos/ciencia-de-datos/simulacion-estocastica/monte-carlo.js",
-  "js/data/conocimientos/finanzas/valuacion/flujo-descontado.js"
+  "js/data/conocimientos/finanzas/valuacion/flujo-descontado.js",
+  "js/data/conocimientos/finanzas/inversiones/Cetes.js"
 ];
