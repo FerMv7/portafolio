@@ -12,7 +12,7 @@ registrarTema(
   "id": "flujo-descontado",
   "titulo": "Flujo de caja descontado",
   "orden": 10,
-  "descripcion": "Método para estimar el valor de una inversión a partir de sus flujos de efectivo futuros, traídos a valor presente.",
+  "descripcion": "Método para estimar hola fer el valor de una inversión a partir de sus flujos de efectivo futuros, traídos a valor presente.",
   "secciones": [
     {
       "subtitulo": "Idea general",
