@@ -9,7 +9,7 @@ registrarTema(
   "nombre": "Inversiones"
 },
 {
-  "id": "cete",
+  "id": "cetes",
   "titulo": "Cetes",
   "orden": 10,
   "descripcion": "Los cetes son invesiones de bajo riesgo",

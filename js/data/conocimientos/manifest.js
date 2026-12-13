@@ -20,6 +20,7 @@ window.ARCHIVOS_CONOCIMIENTOS = [
   "js/data/conocimientos/arquitectura-datos/bases-de-datos/sql.js",
   "js/data/conocimientos/arquitectura-datos/bases-de-datos/postgresql.js",
   "js/data/conocimientos/arquitectura-datos/bases-de-datos/mysql.js",
+  "js/data/conocimientos/arquitectura-datos/bases-de-datos/tipos-de-datos.js",
   "js/data/conocimientos/arquitectura-datos/bases-de-datos/mongodb.js",
   "js/data/conocimientos/ciencia-de-datos/estadistica/medidas-tendencia-central.js",
   "js/data/conocimientos/ciencia-de-datos/estadistica/desviacion-estandar.js",
@@ -37,4 +38,5 @@ window.ARCHIVOS_CONOCIMIENTOS = [
   "js/data/conocimientos/finanzas/valuacion/flujo-descontado.js",
   "js/data/conocimientos/finanzas/inversiones/cete.js",
   "js/data/conocimientos/finanzas/inversiones/bursatil.js"
+
 ]
