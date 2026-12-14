@@ -5,8 +5,8 @@ registrarTema(
   "icono": "database"
 },
 {
-  "id": "modelado-datos",
-  "nombre": "Modelado de Datos"
+  "id": "bases-de-datos-distribuidas",
+  "nombre": "Bases de datos distribuidas"
 },
 {
   "id": "normalizacion",

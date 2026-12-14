@@ -5,8 +5,8 @@ registrarTema(
   "icono": "database"
 },
 {
-  "id": "modelado-datos",
-  "nombre": "Modelado de Datos"
+  "id": "administracion-de-datos",
+  "nombre": "Administración de base de datos"
 },
 {
   "id": "modelo-relacional",

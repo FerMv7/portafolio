@@ -14,14 +14,14 @@
  * ============================================================
  */
 window.ARCHIVOS_CONOCIMIENTOS = [
-  "js/data/conocimientos/arquitectura-datos/modelado-datos/modelo-relacional.js",
-  "js/data/conocimientos/arquitectura-datos/modelado-datos/modelo-dimensional.js",
-  "js/data/conocimientos/arquitectura-datos/modelado-datos/normalizacion.js",
+  "js/data/conocimientos/arquitectura-datos/administracion-de-datos/modelo-relacional.js",
+  "js/data/conocimientos/arquitectura-datos/administracion-de-datos/modelo-dimensional.js",
+  "js/data/conocimientos/arquitectura-datos/administracion-de-datos/normalizacion.js",
   "js/data/conocimientos/arquitectura-datos/bases-de-datos/sql.js",
-  "js/data/conocimientos/arquitectura-datos/bases-de-datos/postgresql.js",
-  "js/data/conocimientos/arquitectura-datos/bases-de-datos/mysql.js",
   "js/data/conocimientos/arquitectura-datos/bases-de-datos/tipos-de-datos.js",
-  "js/data/conocimientos/arquitectura-datos/bases-de-datos/mongodb.js",
+  "js/data/conocimientos/arquitectura-datos/bases-de-datos/modelo-entidad-relacion.js",
+  "js/data/conocimientos/arquitectura-datos/bases-de-datos-distribuidas/bd-distribuida.js",
+  "",
   "js/data/conocimientos/ciencia-de-datos/estadistica/medidas-tendencia-central.js",
   "js/data/conocimientos/ciencia-de-datos/estadistica/desviacion-estandar.js",
   "js/data/conocimientos/ciencia-de-datos/estadistica/distribuciones.js",

@@ -11,7 +11,7 @@ registrarTema(
   {
     id: "tipos-de-datos",
     titulo: "Tipos de datos",
-    orden: 10,
+    orden: 20,
     descripcion: "Elegir bien el tipo de dato es la base de todo, pues ayuda a definir integridad, espacio en disco (rom) y la velocidad de los cálculos cuando se ejecuta una consulta (ram).",
     secciones: [
       {
