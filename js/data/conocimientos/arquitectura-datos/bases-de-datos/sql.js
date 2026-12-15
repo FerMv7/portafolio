@@ -10,7 +10,7 @@ registrarTema(
   },
   {
     id: "introduccion-sql",
-    titulo: "Bases de datos y SQL",
+    titulo: "Bases de datos",
     orden: 5,
     descripcion: "Qué es una base de datos, los conceptos que hay detrás (dato, registro, información, sistema de información) y los problemas que resuelve un sistema gestor frente a los archivos tradicionales: redundancia, consistencia, concurrencia, integridad, seguridad e independencia de los datos.",
     secciones: [
@@ -168,30 +168,6 @@ CREATE INDEX idx_pedidos_cliente ON pedidos (id_cliente);`
               ["Independencia lógica", "Cambios de esquema que rompen aplicaciones", "Vistas, capas de abstracción"],
               ["Independencia física", "Cambios de almacenamiento que rompen aplicaciones", "Índices, particiones, tablespaces"]
             ]
-          }
-        ]
-      },
-      {
-        subtitulo: "3. ¿Y dónde entra SQL?",
-        descripcion: "SQL (Structured Query Language) es el lenguaje estándar para comunicarse con bases de datos relacionales: sirve para definir su estructura, insertar y consultar datos, controlar permisos y manejar transacciones. Se suele dividir en sublenguajes según su función.",
-        tablas: [
-          {
-            encabezados: ["Sublenguaje", "Significado", "Para qué sirve", "Comandos"],
-            filas: [
-              ["DDL", "Data Definition Language", "Definir la estructura", "CREATE, ALTER, DROP, TRUNCATE"],
-              ["DML", "Data Manipulation Language", "Modificar los datos", "INSERT, UPDATE, DELETE"],
-              ["DQL", "Data Query Language", "Consultar los datos", "SELECT"],
-              ["DCL", "Data Control Language", "Controlar permisos", "GRANT, REVOKE"],
-              ["TCL", "Transaction Control Language", "Controlar transacciones", "COMMIT, ROLLBACK, SAVEPOINT"]
-            ]
-          }
-        ],
-        codigo: [
-          {
-            lenguaje: "sql",
-            contenido: `CREATE TABLE clientes (id_cliente INT PRIMARY KEY, nombre VARCHAR(100));  -- DDL
-INSERT INTO clientes VALUES (1, 'Ana López');                              -- DML
-SELECT nombre FROM clientes WHERE id_cliente = 1;                          -- DQL`
           }
         ]
       }
